@@ -3,6 +3,8 @@
 国文研の公開済み、旧：明治期出版広告データベースを検索・閲覧するサイトです。
 サーバー側のAPI、検索処理、書き込み可能なデータベースは使用しません。
 
+<img width="756" alt="image" src="https://github.com/user-attachments/assets/d9959e5d-7b18-4ce0-bc5f-b7e2677a28ba" />
+
 ## 必要な環境
 
 - Node.js 22以上
