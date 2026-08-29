@@ -5,6 +5,12 @@
 
 <img width="756" alt="image" src="https://github.com/user-attachments/assets/d9959e5d-7b18-4ce0-bc5f-b7e2677a28ba" />
 
+## サンプルサイト
+
+下記のNetlifyの無料枠で公開中です。
+
+https://symphonious-kashata-37d767.netlify.app/
+
 ## 必要な環境
 
 - Node.js 22以上
