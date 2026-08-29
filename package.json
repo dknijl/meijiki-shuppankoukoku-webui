@@ -8,7 +8,8 @@
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "test": "vitest run",
     "db:build": "tsx scripts/build-database.ts",
-    "build": "npm run db:build && vite build"
+    "build": "npm run db:build && vite build",
+    "build:netlify": "gzip -dc meijiki.csv.gz > meijiki.csv && CATALOG_CSV=./meijiki.csv npm run build"
   },
   "dependencies": {
     "@sqlite.org/sqlite-wasm": "^3.53.0-build1",
